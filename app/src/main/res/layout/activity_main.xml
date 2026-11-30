@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue"
+    tools:context=".MainActivity">
+
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/main_LBL_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="@dimen/default_margin"
+        android:textSize="@dimen/default_text_size"
+        android:textStyle="bold"
+        tools:text="000"
+        android:textColor="@color/text" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/hearts"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_margin="@dimen/default_margin">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/main_IMG_heart0"
+            android:layout_width="@dimen/heart_dimens"
+            android:layout_height="@dimen/heart_dimens"
+            app:srcCompat="@drawable/heart" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/main_IMG_heart1"
+            android:layout_width="@dimen/heart_dimens"
+            android:layout_height="@dimen/heart_dimens"
+            android:layout_marginHorizontal="@dimen/default_margin"
+            app:srcCompat="@drawable/heart" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/main_IMG_heart2"
+            android:layout_width="@dimen/heart_dimens"
+            android:layout_height="@dimen/heart_dimens"
+            app:srcCompat="@drawable/heart" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/main_BTN_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="@dimen/double_margin"
+        android:backgroundTint="@color/green"
+        android:clickable="true"
+        android:contentDescription="@string/move_left"
+        app:srcCompat="@drawable/arrow_left" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/main_BTN_right"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="@dimen/double_margin"
+        android:backgroundTint="@color/green"
+        android:clickable="true"
+        android:contentDescription="@string/move_right"
+        app:srcCompat="@drawable/arrow_right" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/main_BTN_left"
+        android:layout_below="@id/hearts"
+        android:layout_marginHorizontal="@dimen/double_margin">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_margin="@dimen/default_margin">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud0"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud1"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud2"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud3"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud4"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud5"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_margin="@dimen/default_margin">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud10"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud11"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud12"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud13"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud14"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud15"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_margin="@dimen/default_margin">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud20"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud21"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud22"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud23"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud24"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/main_IMG_cloud25"
+                android:layout_width="@dimen/obstacle_dimens"
+                android:layout_height="@dimen/obstacle_dimens"
+                android:layout_gravity="center"
+                android:visibility="invisible"
+                app:srcCompat="@drawable/thunderstorm" />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/main_BTN_left"
+        android:gravity="center_vertical"
+        android:layout_marginHorizontal="@dimen/double_margin">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/main_IMG_planeL"
+            android:layout_width="@dimen/player_dimens"
+            android:layout_height="@dimen/player_dimens"
+            android:visibility="invisible"
+            app:srcCompat="@drawable/light_plane" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/main_IMG_planeC"
+            android:layout_width="@dimen/player_dimens"
+            android:layout_height="@dimen/player_dimens"
+            android:visibility="invisible"
+            app:srcCompat="@drawable/light_plane" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/main_IMG_planeR"
+            android:layout_width="@dimen/player_dimens"
+            android:layout_height="@dimen/player_dimens"
+            android:visibility="invisible"
+            app:srcCompat="@drawable/light_plane" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+</RelativeLayout>
