@@ -25,7 +25,7 @@ An Android arcade game built in Kotlin where you pilot a plane across 5 lanes, d
   - High scores and coordinates are stored locally using **DataStore**.
   - Uses **FusedLocationProviderClient** with runtime location permissions (gracefully handles denied permissions by saving scores without location data).
 
-## Tech Stack
+## Project Information
 
 - **Presenter:** Iris Halman
 - **Course:** User Interface Development
