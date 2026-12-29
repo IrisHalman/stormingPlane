@@ -1,3 +1,19 @@
+import java.util.Properties
+
+val localProperties = Properties().apply {
+    val file = rootProject.file("local.properties")
+    if (file.exists()) {
+        file.inputStream().use { load(it) }
+    }
+}
+val mapsApiKey = localProperties.getProperty("MAPS_API_KEY") ?: ""
+
+android {
+    defaultConfig {
+        manifestPlaceholders["MAPS_API_KEY"] = mapsApiKey
+    }
+}
+
 plugins {
     alias(libs.plugins.android.application)
 }
@@ -38,7 +54,17 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
+    implementation(libs.play.services.location)
+    implementation(libs.play.services.maps)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
+
+    //GSON:
+    implementation(libs.gson)
+
+    //DataStore:
+    implementation(libs.androidx.datastore.preferences)
+    //Coroutines:
+    implementation(libs.androidx.lifecycle.runtime.ktx)
 }

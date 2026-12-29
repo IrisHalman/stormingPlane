@@ -2,4 +2,20 @@
     <string name="app_name">FirstApp</string>
     <string name="move_left">Move Left</string>
     <string name="move_right">Move Right</string>
+    <string name="buttons">Buttons</string>
+    <string name="sensors">Sensors</string>
+    <string name="game_name">Storming Plane!</string>
+    <string name="movement">Choose movement method:</string>
+    <string name="high_scores">Check your high scores</string>
+    <string name="score_status">%1$s\n%2$d</string>
+    <string name="you_won">🥳 You Won!</string>
+    <string name="game_over">😭 Game Over!</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="this_is_map_fragment">This Is Map Fragment</string>
+    <string name="please_enter_location">Please Enter Location</string>
+    <string name="send">Send</string>
+    <string name="my_location">📍 My Location</string>
+    <string name="top_location">Location</string>
+    <string name="menu">Menu</string>
+    <string name="play_again">play again</string>
 </resources>

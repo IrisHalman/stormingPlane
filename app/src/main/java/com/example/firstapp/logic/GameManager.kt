@@ -4,7 +4,7 @@ import com.example.firstapp.utilities.Constants
 
 class GameManager(private val lifeCount: Int = 3) {
 
-    var player: Int = 1
+    var player: Int = 2
         private set
 
     var score: Int = 0
@@ -13,9 +13,11 @@ class GameManager(private val lifeCount: Int = 3) {
     var in_clouds: Int = 0
         private set
 
-    val in_lane: Int = 6
+    val in_lane: Int = 9
 
-    val lanes: Int = 3
+    val lanes: Int = 5
+
+    var buttons: Boolean = true
 
     val isGameEnded: Boolean
         get() = in_clouds == lifeCount
@@ -24,19 +26,22 @@ class GameManager(private val lifeCount: Int = 3) {
         if (left) {
             if (player != 0) player--
         } else {
-            if (player != 2) player++
+            if (player != 4) player++
         }
     }
 
-    fun hit(hit: Boolean) {
-        if (hit) {
+    fun hit(hit: Int) {
+        if (hit > 0) { // cloud
             in_clouds++
-            score += Constants.GameLogic.SCORE_PANELTY
-        } else score += Constants.GameLogic.SCORE_DEFAULT
+            score += Constants.GameLogic.SCORE_PENALTY
+        } else if (hit < 0) // coin
+            score += Constants.GameLogic.SCORE_COIN
+        else
+            score += Constants.GameLogic.SCORE_DEFAULT
     }
 
-    fun restart() {
-        score = 0
-        in_clouds = 0
-    }
+//    fun restart() {
+//        score = 0
+//        in_clouds = 0
+//    }
 }

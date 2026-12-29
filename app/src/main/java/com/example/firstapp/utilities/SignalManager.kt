@@ -1,11 +1,14 @@
 package com.example.firstapp.utilities
 
+import android.Manifest
 import android.content.Context
+import android.content.pm.PackageManager
 import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
 import android.widget.Toast
+import androidx.core.content.ContextCompat
 
 class SignalManager private constructor(context: Context) {
     private val context: Context = context.applicationContext
@@ -65,4 +68,10 @@ class SignalManager private constructor(context: Context) {
 
         vibrator.vibrate(oneShotVibrationEffect)
     }
+
+    fun Context.hasLocationPermission(): Boolean =
+        ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_FINE_LOCATION) ==
+                PackageManager.PERMISSION_GRANTED ||
+                ContextCompat.checkSelfPermission(this, Manifest.permission.ACCESS_COARSE_LOCATION) ==
+                PackageManager.PERMISSION_GRANTED
 }

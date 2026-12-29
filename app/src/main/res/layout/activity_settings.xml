@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue"
+    tools:context=".Settings">
+
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/sett_LBL_game"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="@dimen/default_margin"
+        android:textSize="@dimen/big_text_size"
+        android:textStyle="bold"
+        android:text="@string/game_name"
+        android:textColor="@color/text" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/sett_LBL_movement"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_margin="@dimen/default_margin"
+        android:textSize="@dimen/small_text_size"
+        android:textStyle="bold"
+        android:text="@string/movement"
+        android:textColor="@color/text" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/sett_IMG_cloud"
+        android:layout_width="@dimen/obstacle_dimens"
+        android:layout_height="@dimen/obstacle_dimens"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/sett_LBL_game"
+        android:layout_margin="@dimen/double_margin"
+        app:srcCompat="@drawable/thunderstorm" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/sett_IMG_plane"
+        android:layout_width="@dimen/player_dimens"
+        android:layout_height="@dimen/player_dimens"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/sett_IMG_cloud"
+        app:srcCompat="@drawable/light_plane" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/sett_LYT_movement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/sett_LBL_movement"
+        android:layout_margin="@dimen/double_margin">
+
+        <View
+            android:layout_width="@dimen/default_margin"
+            android:layout_height="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sett_BTN_buttons"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/buttons" />
+
+        <View
+            android:layout_width="@dimen/default_margin"
+            android:layout_height="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sett_BTN_sensors"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/sensors" />
+
+        <View
+            android:layout_width="@dimen/default_margin"
+            android:layout_height="0dp" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/sett_LBL_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/sett_LYT_movement"
+        android:layout_margin="@dimen/default_margin"
+        android:visibility="invisible"
+        android:textSize="@dimen/big_text_size"
+        android:textStyle="bold"
+        tools:text="Game Status\n1000"
+        android:textColor="@color/text" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/sett_BTN_high_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/sett_LBL_score"
+        android:layout_marginVertical="@dimen/vertical_margin"
+        android:text="@string/high_scores" />
+
+</RelativeLayout>
